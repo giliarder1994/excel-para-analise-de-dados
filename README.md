@@ -9,7 +9,7 @@ Desenvolver competências em Excel por meio de exercícios práticos e simulaç�
 ## 📚 Conteúdos desenvolvidos
 
 | Etapa | Conteúdo |
-|---|---|---|
+|---|---|
 | 01 | Fundamentos e exploração de dados |
 | 02 | Fórmulas e funções essenciais |
 | 03 | Fórmulas intermediárias e avançadas |
