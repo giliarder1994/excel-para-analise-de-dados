@@ -1,2 +1,3 @@
-# excel-para-analise-de-dados
-Estudos práticos de Excel aplicado à Análise de Dados
+# Excel para Análise de Dados
+
+Estudos práticos de Excel aplicado à Análise de Dados!
